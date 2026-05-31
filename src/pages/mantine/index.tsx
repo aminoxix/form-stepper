@@ -1,11 +1,22 @@
 import { useRouter } from "next/router";
 import React, { useMemo, useState } from "react";
 
-import MainLayout from "../layout";
 import { api } from "@/utils/api";
+import MainLayout from "../layout";
 
 import { Button, TextInput } from "@mantine/core";
 
+import { Checkbox } from "@/components/ui/checkbox";
+import { DataTable } from "@/components/ui/data-table";
+import { DataTablePagination } from "@/components/ui/pagination";
+import { notifications } from "@mantine/notifications";
+import {
+  ArrowUpIcon,
+  MagnifyingGlassIcon,
+  Pencil1Icon,
+  PlusIcon,
+  TrashIcon,
+} from "@radix-ui/react-icons";
 import {
   type ColumnDef,
   type SortingState,
@@ -14,17 +25,6 @@ import {
   getSortedRowModel,
   useReactTable,
 } from "@tanstack/react-table";
-import {
-  ArrowUpIcon,
-  MagnifyingGlassIcon,
-  Pencil1Icon,
-  PlusIcon,
-  TrashIcon,
-} from "@radix-ui/react-icons";
-import { Checkbox } from "@/components/ui/checkbox";
-import { DataTable } from "@/components/ui/data-table";
-import { DataTablePagination } from "@/components/ui/pagination";
-import { notifications } from "@mantine/notifications";
 
 type TableType = {
   id: string;
@@ -87,7 +87,7 @@ const MantineIndex = () => {
             socialMedia.topProductsServicesCategories,
         };
       }) ?? [],
-    [allStepperForm]
+    [allStepperForm],
   );
 
   const columns: ColumnDef<TableType>[] = [
@@ -116,11 +116,11 @@ const MantineIndex = () => {
             if (value) {
               setSelectedRowIds(
                 (prevSelectedRowIds) =>
-                  [...prevSelectedRowIds, rowId] as string[]
+                  [...prevSelectedRowIds, rowId] as string[],
               );
             } else {
               setSelectedRowIds((prevSelectedRowIds) =>
-                prevSelectedRowIds.filter((id) => id !== rowId)
+                prevSelectedRowIds.filter((id) => id !== rowId),
               );
             }
           }}

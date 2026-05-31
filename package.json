@@ -10,6 +10,21 @@
     "lint": "next lint",
     "start": "next start"
   },
+  "pnpm": {
+    "overrides": {
+      "flatted": ">=3.4.2",
+      "minimatch": ">=10.0.1",
+      "protobufjs": ">=7.2.5",
+      "ws": ">=8.17.1",
+      "cross-spawn": ">=7.0.6",
+      "braces": ">=3.0.3",
+      "glob": ">=10.4.5",
+      "js-yaml": ">=4.1.0",
+      "picomatch": ">=4.0.2",
+      "follow-redirects": ">=1.15.9",
+      "postcss": ">=8.5.15"
+    }
+  },
   "dependencies": {
     "@mantine/core": "^6.0.14",
     "@mantine/form": "^6.0.14",
@@ -32,11 +47,11 @@
     "clsx": "^2.0.0",
     "dotenv": "^16.3.1",
     "eslint": "8.43.0",
-    "eslint-config-next": "13.4.7",
-    "firebase": "^9.23.0",
+    "eslint-config-next": "16.2.6",
+    "firebase": "^12.14.0",
     "material-symbols": "^0.8.1",
-    "next": "13.4.7",
-    "postcss": "8.4.24",
+    "next": "16.2.6",
+    "postcss": "^8.5.15",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "superjson": "^2.1.0",
